@@ -9,6 +9,7 @@ import { GlyphPiece } from '../ui/GlyphPiece.tsx'
 import { variants } from '../variants/registry.ts'
 import type { VariantInfo } from '../variants/types.ts'
 import { useHubView } from './hubView.ts'
+import { ShareButton } from './ShareButton.tsx'
 
 /** Every hub card, in either view. Dark has no panel shadows (artboard B), so the card gets a dim border instead. */
 const card = 'rounded-card bg-surface text-ink shadow-board hover:text-ink dark:border dark:border-grid'
@@ -27,6 +28,7 @@ export function HubScreen() {
         <div className="flex items-center justify-between gap-3">
           <h1 className="text-[32px] font-bold">XO Lab</h1>
           <div className="flex gap-1">
+            <ShareButton />
             {/* The source code, in a new tab so the hub stays open. */}
             <Tooltip label="XO Lab on GitHub" align="end">
               <a

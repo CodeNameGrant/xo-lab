@@ -4,16 +4,19 @@ import {
   ChevronLeft,
   ChevronRight,
   CircleQuestionMark,
+  Copy,
   Flag,
   LayoutGrid,
   List,
+  Mail,
   Moon,
   RotateCw,
+  Share2,
   Sun,
   X,
   type LucideIcon,
 } from 'lucide-react'
-import { siGithub, type SimpleIcon } from 'simple-icons'
+import { siFacebook, siGithub, siWhatsapp, siX, type SimpleIcon } from 'simple-icons'
 
 /**
  * Every icon in the app, by what it means rather than what it looks like.
@@ -40,6 +43,11 @@ const GLYPHS = {
   /** The theme toggle shows the theme it switches to. */
   lightTheme: Sun,
   darkTheme: Moon,
+  /** The hub's Share button, and in its dialog the Copy button, which shows `chosen` once copied (D-61). */
+  share: Share2,
+  copy: Copy,
+  /** The share dialog's email link. */
+  email: Mail,
 } satisfies Record<string, LucideIcon>
 
 /**
@@ -50,6 +58,10 @@ const GLYPHS = {
 const BRANDS = {
   /** The hub's link to the source code. */
   sourceCode: siGithub,
+  /** The share dialog's links (D-61). */
+  whatsApp: siWhatsapp,
+  facebook: siFacebook,
+  xSocial: siX,
 } satisfies Record<string, SimpleIcon>
 
 export type IconName = keyof typeof GLYPHS | keyof typeof BRANDS

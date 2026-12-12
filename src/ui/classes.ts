@@ -21,3 +21,10 @@ export const iconButton =
  */
 export const boardTile =
   'flex min-h-11 min-w-11 items-center justify-center rounded-tile border border-grid bg-surface data-[win=O]:border-player-o data-[win=S]:border-player-s data-[win=X]:border-player-x motion-safe:transition-colors motion-safe:duration-300 dark:data-win:bg-win light:data-[win=O]:bg-tint-o light:data-[win=S]:bg-tint-s light:data-[win=X]:bg-tint-x'
+
+/**
+ * A panel opened over the screen with the browser's built-in modal `<dialog>`: How to play,
+ * and the hub's share dialog. The backdrop dims the screen behind it.
+ */
+export const dialogPanel =
+  'm-auto w-[min(400px,calc(100%-32px))] rounded-board bg-surface text-ink shadow-board backdrop:bg-backdrop'

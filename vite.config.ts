@@ -37,6 +37,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
+        // The link preview picture is for other sites' crawlers, never shown in the app (D-61).
+        globIgnores: ['og-image.png'],
         // The Google Fonts stylesheet and font files, kept once fetched so the fonts work offline too.
         runtimeCaching: [
           {
