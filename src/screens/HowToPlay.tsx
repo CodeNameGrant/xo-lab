@@ -1,6 +1,6 @@
 import { useId, useRef } from 'react'
 import type { VariantInfo } from '../variants/types.ts'
-import { iconButton } from '../ui/classes.ts'
+import { dialogPanel, iconButton } from '../ui/classes.ts'
 import { Icon } from '../ui/icon.tsx'
 import { Tooltip } from '../ui/Tooltip.tsx'
 
@@ -29,7 +29,7 @@ export function HowToPlay({ info }: { info: VariantInfo }) {
       </Tooltip>
       <dialog
         ref={dialog}
-        className="m-auto w-[min(400px,calc(100%-32px))] rounded-board bg-surface text-ink shadow-board backdrop:bg-backdrop"
+        className={dialogPanel}
         aria-labelledby={titleId}
         // A tap on the dimmed backdrop (outside the panel) closes it.
         onClick={(event) => event.target === dialog.current && dialog.current.close()}

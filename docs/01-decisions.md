@@ -8,67 +8,69 @@ Every decision about XO Lab that is worth defending later, in the order it was m
 
 ## Index
 
-| #    | Date       | Decision                                                       | Status                                          |
-| ---- | ---------- | -------------------------------------------------------------- | ----------------------------------------------- |
-| D-01 | 2026-11-09 | Track work in GitHub Issues with the default triage labels     | Accepted                                        |
-| D-02 | 2026-11-09 | Split the spec into six tickets across four milestones         | Accepted                                        |
-| D-03 | 2026-11-09 | Vite, React, TypeScript and React Router on Vercel             | Accepted                                        |
-| D-04 | 2026-11-09 | Pin Vite as the framework in `vercel.json`                     | Accepted                                        |
-| D-05 | 2026-11-09 | One rules contract for every variant                           | Accepted                                        |
-| D-06 | 2026-11-09 | A game is the first player plus the move list                  | Accepted, reason updated by D-41                |
-| D-07 | 2026-11-09 | A registry of variants, each loaded only when opened           | Accepted                                        |
-| D-08 | 2026-11-09 | One contract test suite runs for every variant                 | Accepted                                        |
-| D-09 | 2026-11-09 | Player 1 is X; the first move alternates per new game          | Accepted                                        |
-| D-10 | 2026-11-09 | Undo in memory now, saved across reloads in M4                 | Superseded by D-21                              |
-| D-11 | 2026-11-09 | A status line under the board                                  | Superseded by D-22                              |
-| D-12 | 2026-11-09 | Light theme A · Clean minimal from the design canvas           | Accepted, O colour superseded by D-23           |
-| D-13 | 2026-11-10 | Tailwind v4 utilities and an app-only token palette            | Accepted                                        |
-| D-14 | 2026-11-10 | Lucide icons, with X and O as matched game pieces              | Accepted                                        |
-| D-15 | 2026-11-10 | Prettier, four gates, squash-only `main`                       | Accepted                                        |
-| D-16 | 2026-11-10 | Agents never commit or push unless asked                       | Accepted                                        |
-| D-17 | 2026-11-10 | The theme lives on `<html data-theme>`                         | Accepted                                        |
-| D-18 | 2026-11-10 | Dark theme B · Neon arcade, with `dark:`/`light:` variants     | Accepted                                        |
-| D-19 | 2026-11-10 | Player colour tokens are `player-x` and `player-o`             | Accepted                                        |
-| D-20 | 2026-11-10 | Motion only when the device allows it                          | Accepted                                        |
-| D-21 | 2026-11-10 | No undo                                                        | Accepted                                        |
-| D-22 | 2026-11-10 | The player cards show the turn and the result                  | Accepted                                        |
-| D-23 | 2026-11-10 | An off-red O in the light theme                                | Accepted                                        |
-| D-24 | 2026-11-10 | Winning squares take the winner's tint in light                | Accepted                                        |
-| D-25 | 2026-11-10 | One game screen for every variant; only the board varies       | Accepted                                        |
-| D-26 | 2026-11-10 | Docs are numbered files under `docs/`                          | Accepted                                        |
-| D-27 | 2026-11-10 | Infinite's disappearing piece fades and pulses                 | Accepted                                        |
-| D-28 | 2026-11-10 | The light 3×3 board is tiles, like the dark one                | Accepted                                        |
-| D-29 | 2026-11-10 | Ultimate's squares are smaller than 44 px                      | Superseded by D-31                              |
-| D-30 | 2026-11-10 | Ultimate's board: rings, tints and a large mark                | Accepted                                        |
-| D-31 | 2026-11-10 | Ultimate's board reaches to 6 px from the screen edge          | Accepted                                        |
-| D-32 | 2026-11-11 | Shift: a 3×3 window that moves over a 5×5 field                | Accepted                                        |
-| D-33 | 2026-11-11 | A draw as soon as no line can be won                           | Accepted                                        |
-| D-34 | 2026-11-11 | Shift's window moves only by dragging it                       | Accepted                                        |
-| D-35 | 2026-11-11 | A variant has two or three players, fixed per variant          | Accepted                                        |
-| D-36 | 2026-11-11 | Player 3 is a gold star                                        | Accepted                                        |
-| D-37 | 2026-11-11 | Player 3's card is centred on a second row                     | Accepted                                        |
-| D-38 | 2026-11-11 | Trio is played on a 5×5 board                                  | Superseded by D-39                              |
-| D-39 | 2026-11-11 | Trio is played on a 4×4 board                                  | Accepted                                        |
-| D-40 | 2026-11-12 | Misère: a completed line loses                                 | Accepted                                        |
-| D-41 | 2026-11-12 | No saved games                                                 | Accepted, what is kept widened by D-49 and D-50 |
-| D-42 | 2026-11-12 | The score on the player cards, and a flag for the starter      | Accepted                                        |
-| D-43 | 2026-11-13 | Shared marks are neutral, and some variants have no draws line | Accepted                                        |
-| D-44 | 2026-11-13 | Notakto: three boards, everyone plays X                        | Accepted                                        |
-| D-45 | 2026-11-13 | Wild: 4×4, X or O each turn, chosen in a callout               | Accepted, callout superseded by D-58            |
-| D-46 | 2026-11-15 | An AI can play Player 2 in every two-player variant            | Accepted, saving changed by D-49                |
-| D-47 | 2026-11-15 | The AI is our own Monte Carlo tree search over the contract    | Accepted                                        |
-| D-48 | 2026-11-15 | The AI is chosen on Player 2's card                            | Accepted                                        |
-| D-49 | 2026-11-15 | Who plays Player 2 is remembered on the device                 | Accepted                                        |
-| D-50 | 2026-11-15 | The hub shows a list or a grid, remembered on the device       | Accepted                                        |
-| D-51 | 2026-11-15 | Tooltips on the header buttons, and a long press on touch      | Accepted                                        |
-| D-52 | 2026-11-15 | The hub and How to play say the AI is there                    | Accepted                                        |
-| D-53 | 2026-11-16 | XO Lab is an installable app that plays offline                | Accepted                                        |
-| D-54 | 2026-11-16 | Pyramid: nine squares, seven lines                             | Accepted                                        |
-| D-55 | 2026-11-16 | Harvest: 24 moves, and the most lines wins                     | Accepted                                        |
-| D-56 | 2026-11-16 | March: four pieces each, moved one step at a time              | Accepted                                        |
-| D-57 | 2026-11-16 | Numerical: numbers as pieces, odd and even swapping each game  | Accepted, callout superseded by D-58            |
-| D-58 | 2026-11-16 | Pick a piece from a tray, then tap a square                    | Accepted                                        |
-| D-59 | 2026-11-17 | SOS: score an SOS, go again, most SOSs wins                    | Accepted                                        |
+| #    | Date       | Decision                                                        | Status                                          |
+| ---- | ---------- | --------------------------------------------------------------- | ----------------------------------------------- |
+| D-01 | 2026-11-09 | Track work in GitHub Issues with the default triage labels      | Accepted                                        |
+| D-02 | 2026-11-09 | Split the spec into six tickets across four milestones          | Accepted                                        |
+| D-03 | 2026-11-09 | Vite, React, TypeScript and React Router on Vercel              | Accepted                                        |
+| D-04 | 2026-11-09 | Pin Vite as the framework in `vercel.json`                      | Accepted                                        |
+| D-05 | 2026-11-09 | One rules contract for every variant                            | Accepted                                        |
+| D-06 | 2026-11-09 | A game is the first player plus the move list                   | Accepted, reason updated by D-41                |
+| D-07 | 2026-11-09 | A registry of variants, each loaded only when opened            | Accepted                                        |
+| D-08 | 2026-11-09 | One contract test suite runs for every variant                  | Accepted                                        |
+| D-09 | 2026-11-09 | Player 1 is X; the first move alternates per new game           | Accepted                                        |
+| D-10 | 2026-11-09 | Undo in memory now, saved across reloads in M4                  | Superseded by D-21                              |
+| D-11 | 2026-11-09 | A status line under the board                                   | Superseded by D-22                              |
+| D-12 | 2026-11-09 | Light theme A · Clean minimal from the design canvas            | Accepted, O colour superseded by D-23           |
+| D-13 | 2026-11-10 | Tailwind v4 utilities and an app-only token palette             | Accepted                                        |
+| D-14 | 2026-11-10 | Lucide icons, with X and O as matched game pieces               | Accepted                                        |
+| D-15 | 2026-11-10 | Prettier, four gates, squash-only `main`                        | Accepted                                        |
+| D-16 | 2026-11-10 | Agents never commit or push unless asked                        | Accepted                                        |
+| D-17 | 2026-11-10 | The theme lives on `<html data-theme>`                          | Accepted                                        |
+| D-18 | 2026-11-10 | Dark theme B · Neon arcade, with `dark:`/`light:` variants      | Accepted                                        |
+| D-19 | 2026-11-10 | Player colour tokens are `player-x` and `player-o`              | Accepted                                        |
+| D-20 | 2026-11-10 | Motion only when the device allows it                           | Accepted                                        |
+| D-21 | 2026-11-10 | No undo                                                         | Accepted                                        |
+| D-22 | 2026-11-10 | The player cards show the turn and the result                   | Accepted                                        |
+| D-23 | 2026-11-10 | An off-red O in the light theme                                 | Accepted                                        |
+| D-24 | 2026-11-10 | Winning squares take the winner's tint in light                 | Accepted                                        |
+| D-25 | 2026-11-10 | One game screen for every variant; only the board varies        | Accepted                                        |
+| D-26 | 2026-11-10 | Docs are numbered files under `docs/`                           | Accepted                                        |
+| D-27 | 2026-11-10 | Infinite's disappearing piece fades and pulses                  | Accepted                                        |
+| D-28 | 2026-11-10 | The light 3×3 board is tiles, like the dark one                 | Accepted                                        |
+| D-29 | 2026-11-10 | Ultimate's squares are smaller than 44 px                       | Superseded by D-31                              |
+| D-30 | 2026-11-10 | Ultimate's board: rings, tints and a large mark                 | Accepted                                        |
+| D-31 | 2026-11-10 | Ultimate's board reaches to 6 px from the screen edge           | Accepted                                        |
+| D-32 | 2026-11-11 | Shift: a 3×3 window that moves over a 5×5 field                 | Accepted                                        |
+| D-33 | 2026-11-11 | A draw as soon as no line can be won                            | Accepted                                        |
+| D-34 | 2026-11-11 | Shift's window moves only by dragging it                        | Accepted                                        |
+| D-35 | 2026-11-11 | A variant has two or three players, fixed per variant           | Accepted                                        |
+| D-36 | 2026-11-11 | Player 3 is a gold star                                         | Accepted                                        |
+| D-37 | 2026-11-11 | Player 3's card is centred on a second row                      | Accepted                                        |
+| D-38 | 2026-11-11 | Trio is played on a 5×5 board                                   | Superseded by D-39                              |
+| D-39 | 2026-11-11 | Trio is played on a 4×4 board                                   | Accepted                                        |
+| D-40 | 2026-11-12 | Misère: a completed line loses                                  | Accepted                                        |
+| D-41 | 2026-11-12 | No saved games                                                  | Accepted, what is kept widened by D-49 and D-50 |
+| D-42 | 2026-11-12 | The score on the player cards, and a flag for the starter       | Accepted                                        |
+| D-43 | 2026-11-13 | Shared marks are neutral, and some variants have no draws line  | Accepted                                        |
+| D-44 | 2026-11-13 | Notakto: three boards, everyone plays X                         | Accepted                                        |
+| D-45 | 2026-11-13 | Wild: 4×4, X or O each turn, chosen in a callout                | Accepted, callout superseded by D-58            |
+| D-46 | 2026-11-15 | An AI can play Player 2 in every two-player variant             | Accepted, saving changed by D-49                |
+| D-47 | 2026-11-15 | The AI is our own Monte Carlo tree search over the contract     | Accepted                                        |
+| D-48 | 2026-11-15 | The AI is chosen on Player 2's card                             | Accepted                                        |
+| D-49 | 2026-11-15 | Who plays Player 2 is remembered on the device                  | Accepted                                        |
+| D-50 | 2026-11-15 | The hub shows a list or a grid, remembered on the device        | Accepted                                        |
+| D-51 | 2026-11-15 | Tooltips on the header buttons, and a long press on touch       | Accepted                                        |
+| D-52 | 2026-11-15 | The hub and How to play say the AI is there                     | Accepted                                        |
+| D-53 | 2026-11-16 | XO Lab is an installable app that plays offline                 | Accepted                                        |
+| D-54 | 2026-11-16 | Pyramid: nine squares, seven lines                              | Accepted                                        |
+| D-55 | 2026-11-16 | Harvest: 24 moves, and the most lines wins                      | Accepted                                        |
+| D-56 | 2026-11-16 | March: four pieces each, moved one step at a time               | Accepted                                        |
+| D-57 | 2026-11-16 | Numerical: numbers as pieces, odd and even swapping each game   | Accepted, callout superseded by D-58            |
+| D-58 | 2026-11-16 | Pick a piece from a tray, then tap a square                     | Accepted                                        |
+| D-59 | 2026-11-17 | SOS: score an SOS, go again, most SOSs wins                     | Accepted                                        |
+| D-60 | 2026-11-17 | A GitHub link on the hub, and brand logos from simple-icons     | Accepted                                        |
+| D-61 | 2026-12-12 | A Share button on the hub: the phone's share sheet, or a dialog | Accepted                                        |
 
 ---
 
@@ -663,3 +665,15 @@ The pieces are numbers, drawn by a new `<NumberPiece>` in `src/ui/`: real text i
 **Why.** Grant asked for the GitHub logo. Lucide removed its brand icons, so it has no GitHub mark; simple-icons is the maintained source of brand logos as SVG paths, and keeping them behind `<Icon>` leaves one way to draw an icon.
 
 **Considered.** A Lucide git icon in its place (rejected by Grant: not the GitHub logo). The logo's path pasted into `icon.tsx` (rejected: a hand-drawn SVG to maintain by hand).
+
+## 2026-12-12
+
+### D-61 · A Share button on the hub: the phone's share sheet, or a dialog
+
+**Status:** Accepted
+
+**Decision.** The hub's top right gains a Share button, first in the row (left of the GitHub link), drawn with Lucide's `Share2` and labelled "Share XO Lab", with a tooltip like its neighbours. It always shares the live site, `https://xo-lab.vercel.app/`, with the site's description as the message. On a phone or tablet (the browser can open the system share sheet and a touch screen is the main pointer, `(pointer: coarse)`), it opens the device's own share sheet. Everywhere else, and if the sheet refuses to open for any reason but being closed, it opens a share dialog styled like How to play: the link in a read-only input, a Copy button that reads "Copied" with a check for two seconds (and says "Link copied" to screen readers), and links to share on WhatsApp, Facebook, X and by email. The links are brand logos from simple-icons (D-60) in the theme's colours, not the brands' own. The page gains Open Graph tags and a 1200×630 picture, `public/og-image.png` (the app icon beside the name and description on the light theme's page colour), so a shared link shows a preview card; the picture is left out of the offline cache. The dialog's panel classes move to `dialogPanel` in `src/ui/classes.ts`, shared with How to play.
+
+**Why.** Grant asked for a way to share the app from the hub. The input is read-only rather than disabled, because a disabled input can't be focused or selected and screen readers skip it. Phones get their own sheet because it reaches every app and contact the person has; desktops get the dialog because their share panels are sparse or missing. The address is fixed so that sharing from a preview or localhost still sends a link that works, and the Open Graph tags need a fixed address anyway. Without the tags, a shared link shows as a bare address.
+
+**Considered.** The dialog everywhere, with a "More options…" button opening the system sheet (rejected by Grant in favour of the sheet on phones). Any browser that supports the system sheet getting it, desktop Chrome on Windows included (rejected: the Windows panel is a poor replacement for the dialog). Deciding by screen width (rejected: a narrow desktop window isn't a phone). Brand colours on the logos (rejected: new tokens for each, and it would clash with the theme). Messenger (rejected: its share link needs a Facebook app ID). A hub screenshot as the preview picture (rejected: goes stale as variants are added).
